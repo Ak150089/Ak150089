@@ -78,7 +78,7 @@ Digital marketplace for game top-ups and premium digital services in Myanmar.
 
 Automated order management, payment processing and digital product delivery.
 
-🔗 [Telegram Bot](https://t.me/yuzuni_premium_bot)
+🔗 [Telegram Bot](https://t.me/Auto8Sell_bot)
 
 </td>
 </tr>
@@ -86,9 +86,8 @@ Automated order management, payment processing and digital product delivery.
 <tr>
 <td width="50%">
 
-### 💎 Premium Apps Store
-
-Digital storefront for premium applications, subscriptions and online services.
+### 💎Auto Sell bot
+www.otaku-world-mm.com မှာတင်ဆက်ထားတဲ့ မြန်မာဘာသာပြန် ရုပ်ပြစာအုပ်တွေကို အလွယ်တကူဖတ်နိုင်ပါပြီ
 
 </td>
 <td width="50%">
