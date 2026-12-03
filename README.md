@@ -65,11 +65,20 @@ An AI-powered multilingual support platform designed for international students 
 <tr>
 <td width="50%">
 
-### 🎮 GamingItem MM
+### 🌐 Otaku World MM
 
-Digital marketplace for game top-ups and premium digital services in Myanmar.
+A digital publishing and reading platform for Myanmar audiences.
 
-🔗 [Visit Website](https://gamingitem-mm.shop)
+**Key Features:**
+- Content Management System
+- User Account & Point System
+- REST API Integration
+- Telegram Bot Integration
+- Cloud Infrastructure
+
+**Tech Stack:** Node.js · REST API · NGINX · Cloudflare · Linux
+
+🔗 [Visit Website](https://www.otaku-world-mm.com/)
 
 </td>
 <td width="50%">
@@ -92,9 +101,7 @@ www.otaku-world-mm.com မှာတင်ဆက်ထားတဲ့ မြန�
 </td>
 <td width="50%">
 
-### ⚡ AI Workflow Automation
-
-Intelligent automation workflows powered by AI models and agents.
+Premium Episodesတွေအတွက် Pointများကို🔗 [Telegram Bot](https://t.me/Auto8Sell_bot) မှာအလွယ်တကူဝယ်ယူဖတ်ရှု့နိုင်ပါပြီ
 
 </td>
 </tr>
