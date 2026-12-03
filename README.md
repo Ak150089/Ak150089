@@ -1,155 +1,203 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C63FF,100:38BDF8&height=200&section=header&text=SHINE%20AKER&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Product%20Engineer%20%26%20Full%20Stack%20Developer&descAlignY=58&descSize=20" width="100%"/>
+# SHINE AKER
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=650&lines=AI+Product+Engineer;Building+Automation+%26+SaaS;React+%E2%80%A2+Node.js+%E2%80%A2+AI+Agents" alt="Typing SVG" />
+### AI Product Engineer | Full-Stack Developer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=AI+Product+Engineer;Full-Stack+Developer;Building+AI-Powered+Products;Automation+%26+SaaS" alt="Typing Animation"/>
+
+<p>
+  <img src="https://img.shields.io/badge/Based_in-Japan-38BDF8?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Focus-AI_%26_Automation-A855F7?style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=Ak150089&color=A855F7&style=for-the-badge"/>
+</p>
 
 </div>
 
-<br/>
+---
 
 ## 👋 About Me
 
-I'm **Shine**, an AI-assisted full-stack developer building real products — not just side projects.
+I'm **Shine**, an AI-assisted full-stack developer and IT student based in Japan.
 
-Currently working on:
+I enjoy turning ideas into practical digital products by combining artificial intelligence, software development, automation, and user-centered design.
 
-- 🎮 **GamingItem MM** — Game top-up & premium digital services platform
-- 🤖 **Telegram Automation** — Order management, payment & delivery bots
-- 🧠 **AI Workflow** — OpenAI, Claude, Gemini, DeepSeek integrations
+- 🎓 Building AI-powered educational platforms
+- 🎮 Developing digital commerce solutions
+- 🤖 Creating Telegram bots and automation systems
+- 🧠 Exploring AI agents and intelligent workflows
+- 🎨 Passionate about UI/UX and product design
 
-<br/>
+---
 
-## 🚀 Featured Products
+## 🚀 Featured Projects
 
 <table>
+<tr>
+<td colspan="2">
+
+### 🎓 AI Campus
+
+An AI-powered multilingual support platform designed for international students living and studying in Japan.
+
+**Features**
+
+- AI Learning Assistant
+- PDF & Document Analysis
+- Multilingual Support
+- Calendar & Task Management
+- AI Career & Resume Support
+- Student Dashboard
+
+**Tech Stack:** Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Gemini API
+
+<a href="https://ai-campus-mm.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/Ak150089/AI-Campus">
+<img src="https://img.shields.io/badge/Source_Code-A855F7?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
 <tr>
 <td width="50%">
 
 ### 🎮 GamingItem MM
-Myanmar's digital marketplace for game top-ups & premium services
-<br/>🔗 <a href="https://gamingitem-mm.shop">gamingitem-mm.shop</a>
+
+Digital marketplace for game top-ups and premium digital services in Myanmar.
+
+🔗 [Visit Website](https://gamingitem-mm.shop)
 
 </td>
 <td width="50%">
 
 ### 🤖 Telegram Sales Bot
-Automated order management, payments & delivery for digital goods
-<br/>🔗 <a href="https://t.me/yuzuni_premium_bot">Telegram Bot</a>
+
+Automated order management, payment processing and digital product delivery.
+
+🔗 [Telegram Bot](https://t.me/yuzuni_premium_bot)
 
 </td>
 </tr>
+
 <tr>
 <td width="50%">
 
 ### 💎 Premium Apps Store
-Curated storefront for premium digital products & subscriptions
+
+Digital storefront for premium applications, subscriptions and online services.
 
 </td>
 <td width="50%">
 
 ### ⚡ AI Workflow Automation
-End-to-end automation pipelines powered by AI agents
+
+Intelligent automation workflows powered by AI models and agents.
 
 </td>
 </tr>
 </table>
 
-<br/>
+---
 
 ## 🛠️ Tech Stack
 
-**Frontend**
+### Frontend
 
 ![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=38BDF8)
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=A855F7)
-![Tailwind](https://img.shields.io/badge/Tailwind-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0D1117?style=for-the-badge&logo=framer&logoColor=A855F7)
 
-**Backend**
+### Backend & Database
 
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=A855F7)
-![Express](https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=38BDF8)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=A855F7)
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=68A063)
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=38BDF8)
+![Express](https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=38BDF8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=38BDF8)
 
-**Automation**
-
-![Telegram Bot](https://img.shields.io/badge/Telegram%20Bot-0D1117?style=for-the-badge&logo=telegram&logoColor=38BDF8)
-![n8n](https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&logo=n8n&logoColor=A855F7)
-![REST API](https://img.shields.io/badge/REST%20API-0D1117?style=for-the-badge&logo=fastapi&logoColor=38BDF8)
-
-**AI**
+### AI & Automation
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-0D1117?style=for-the-badge&logo=openai&logoColor=A855F7)
-![Claude](https://img.shields.io/badge/Claude-0D1117?style=for-the-badge&logo=anthropic&logoColor=38BDF8)
-![Gemini](https://img.shields.io/badge/Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=A855F7)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-0D1117?style=for-the-badge&logo=deepseek&logoColor=38BDF8)
+![Claude](https://img.shields.io/badge/Claude-0D1117?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=38BDF8)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-0D1117?style=for-the-badge&logoColor=38BDF8)
+![Telegram](https://img.shields.io/badge/Telegram_Bot-0D1117?style=for-the-badge&logo=telegram&logoColor=38BDF8)
+![n8n](https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&logo=n8n&logoColor=EA4B71)
 
-<br/>
+### Deployment & Tools
+
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=38BDF8)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0D1117?style=for-the-badge&logo=cloudflare&logoColor=F38020)
+
+---
 
 ## 🎯 Current Focus
 
 ```text
-🔨 Building:  GamingItem MM
-📚 Learning:  AI Agents
-🚀 Goal:      Launch SaaS Products
+Building    : AI Campus & GamingItem MM
+Learning    : AI Agents & Full-Stack Development
+Exploring   : RAG, Automation & SaaS
+Strengths   : Product Ideas & UI/UX Design
+Goal        : Build Useful AI-Powered Products
 ```
 
-<br/>
+---
 
-## 📊 GitHub Metrics
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ak150089&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=38BDF8&text_color=E5E7EB&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ak150089&layout=compact&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=E5E7EB" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ak150089&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub Statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ak150089&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ak150089&hide_border=true&background=0D1117&ring=A855F7&fire=38BDF8&currStreakLabel=A855F7&sideLabels=E5E7EB&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=6B7280" />
+  <img src="https://streak-stats.demolab.com?user=Ak150089&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
+
+---
+
+## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ak150089&theme=dracula&no-frame=true&no-bg=true&margin-w=10&row=1" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ak150089&bg_color=0D1117&color=38BDF8&line=A855F7&point=ffffff&hide_border=true" alt="Contribution Activity"/>
 </p>
 
-<br/>
+---
 
-## 🐍 Contribution Snake
+## 📬 Connect With Me
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ak150089/Ak150089/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+  <a href="https://github.com/Ak150089">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:shineaker@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8"/>
+  </a>
+  <a href="https://t.me/ShineAker">
+    <img src="https://img.shields.io/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=38BDF8"/>
+  </a>
+  <a href="https://ai-campus-mm.vercel.app/">
+    <img src="https://img.shields.io/badge/AI_Campus-0D1117?style=for-the-badge&logo=vercel&logoColor=A855F7"/>
+  </a>
 </p>
 
-<sub>⚠️ Snake animation needs a one-time setup — see `snake.yml` workflow file below.</sub>
-
-<br/>
-
-## 📈 Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ak150089&bg_color=0D1117&color=38BDF8&line=A855F7&point=ffffff&hide_border=true" />
-</p>
-
-<br/>
-
-## 📬 Connect
-
-<p align="center">
-  <a href="https://github.com/Ak150089"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=E5E7EB" /></a>
-  <a href="mailto:shineaker@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" /></a>
-  <a href="https://gamingitem-mm.shop"><img src="https://img.shields.io/badge/Website-0D1117?style=for-the-badge&logo=googlechrome&logoColor=A855F7" /></a>
-  <a href="https://t.me/ShineAker"><img src="https://img.shields.io/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=38BDF8" /></a>
-</p>
+---
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Ak150089&color=A855F7&style=for-the-badge)
+### Think. Build. Automate. Improve.
 
-</div>
-
-<br/>
-
-<div align="center">
-
-*Build once. Automate forever.*
+*Turning ideas into real digital products.*
 
 </div>
